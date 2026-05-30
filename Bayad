@@ -1,0 +1,122 @@
+v3 = r'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Bayad Sarwar | Ultra‑Premium Academic Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;background:#08111f;color:#eef2ff}
+nav{position:fixed;top:0;width:100%;padding:18px 8%;display:flex;justify-content:space-between;background:rgba(6,10,20,.92);z-index:100}
+nav a{color:#fff;text-decoration:none;margin-left:18px}
+.hero{height:100vh;display:flex;align-items:center;padding:0 8%;
+background:linear-gradient(135deg,#0b1220,#172554,#1d4ed8)}
+.hero-content{max-width:760px}
+.hero h1{font-size:4.7rem;font-weight:900}
+.hero p{margin:20px 0;color:#cbd5e1;font-size:1.1rem}
+.btn{padding:14px 24px;border-radius:10px;text-decoration:none;background:#3b82f6;color:#fff;display:inline-block;margin-right:12px}
+section{padding:110px 8%}
+h2{font-size:2.2rem;color:#60a5fa;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+.card{background:rgba(255,255,255,.06);padding:28px;border-radius:20px;
+box-shadow:0 8px 30px rgba(0,0,0,.25);transition:.35s}
+.card:hover{transform:translateY(-10px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.stat{background:#111827;padding:24px;border-radius:18px}
+.stat h3{font-size:2rem;color:#60a5fa}
+.profile{display:flex;gap:35px;align-items:center;flex-wrap:wrap}
+.avatar{
+width:230px;height:230px;border-radius:50%;
+background:linear-gradient(135deg,#60a5fa,#1e3a8a);
+display:flex;justify-content:center;align-items:center;
+font-size:4rem;font-weight:900}
+footer{background:#020617;text-align:center;padding:35px}
+@media(max-width:800px){.hero h1{font-size:3rem}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<nav>
+<div><strong>Bayad Sarwar</strong></div>
+<div>
+<a href="#about">About</a>
+<a href="#teaching">Teaching</a>
+<a href="#research">Research</a>
+<a href="#media">Media</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<div class="hero">
+<div class="hero-content">
+<h1>Bayad Sarwar</h1>
+<h3>Lecturer • Researcher • Policy Analyst</h3>
+<p>Exploring diplomacy, international relations, conflict resolution, humanitarian intervention, policy innovation, and institutional development.</p>
+<a href="#about" class="btn">Explore Profile</a>
+<a href="#" class="btn">Download CV</a>
+</div>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="profile">
+<div class="avatar">BS</div>
+<div>
+<p>Professional academic profile, research leadership, policy engagement, teaching excellence, media commentary, and strategic initiatives. Replace this section with your full biography and profile image.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Academic Snapshot</h2>
+<div class="stats">
+<div class="stat"><h3>10+</h3><p>Courses</p></div>
+<div class="stat"><h3>50+</h3><p>Projects</p></div>
+<div class="stat"><h3>20+</h3><p>Talks & Media</p></div>
+<div class="stat"><h3>100+</h3><p>Students Mentored</p></div>
+</div>
+</section>
+
+<section id="teaching">
+<h2>Teaching Portfolio</h2>
+<div class="grid">
+<div class="card"><h3>Diplomacy & Conflict Resolution</h3><p>Mediation, negotiation, diplomacy.</p></div>
+<div class="card"><h3>Humanitarian Intervention</h3><p>Global politics & ethics.</p></div>
+<div class="card"><h3>International Relations</h3><p>Political systems & global governance.</p></div>
+</div>
+</section>
+
+<section id="research">
+<h2>Research & Publications</h2>
+<div class="grid">
+<div class="card"><h3>Publication Database</h3><p>Add papers, articles, books, and reports.</p></div>
+<div class="card"><h3>Research Agenda</h3><p>Diplomacy, conflict, regional politics, policy.</p></div>
+<div class="card"><h3>Think‑Tank & Policy Work</h3><p>Institutional and analytical initiatives.</p></div>
+</div>
+</section>
+
+<section id="media">
+<h2>Media & Interviews</h2>
+<div class="grid">
+<div class="card">TV appearances</div>
+<div class="card">Interviews & Commentary</div>
+<div class="card">Public Speaking Gallery</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact & Networks</h2>
+<div class="card">
+<p>Email: your-email@example.com</p>
+<p>LinkedIn • ResearchGate • X/Twitter • University Profile</p>
+</div>
+</section>
+
+<footer>© 2026 Bayad Sarwar | Ultra‑Premium Website V3</footer>
+
+</body>
+</html>'''
+path='/mnt/data/BayadSarwar_Version3_ULTRA.html'
+open(path,'w').write(v3)
+print(path)
